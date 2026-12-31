@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Disaster alerts nobody understands — Pains of Brazil</title>
+<style>
+:root{
+  --ink:#101418; --paper:#ffffff; --muted:#4a5560;
+  --accent:#14467c; --brass:#b08d2f; --line:#d9dee4;
+  --card:#f6f8fa;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman',serif;
+  font-size:20px;line-height:1.6}
+.wrap{max-width:1020px;margin:0 auto;padding:0 20px 64px}
+header{border-bottom:3px solid var(--brass);padding:28px 0 18px;margin-bottom:8px}
+.brand{font-size:.82em;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);font-weight:bold}
+h1{font-size:2.1em;line-height:1.15;margin:.25em 0 .3em}
+h2{font-size:1.35em;margin:1.4em 0 .4em;color:var(--ink)}
+.tagline{font-size:1.12em;color:var(--muted);max-width:44em}
+.langs{font-size:.85em;margin-top:10px}
+.langs a{color:var(--accent);margin-right:14px}
+.intro{max-width:44em}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:18px;margin-top:26px}
+.card{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--accent);
+  padding:18px 20px;border-radius:6px}
+.card h3{margin:.1em 0 .35em;font-size:1.12em;line-height:1.3}
+.card h3 a{color:var(--ink);text-decoration:none}
+.card h3 a:hover{text-decoration:underline}
+.card .num{font-size:1.25em;font-weight:bold;color:var(--accent);line-height:1.35}
+.card p{margin:.5em 0 0;color:var(--muted);font-size:.92em}
+.card .go{display:inline-block;margin-top:12px;color:var(--accent);font-weight:bold}
+.headline{font-size:1.5em;font-weight:bold;color:var(--accent);line-height:1.3;margin:.2em 0 .6em}
+.ev{border-left:4px solid var(--brass);padding:6px 0 6px 16px;margin:14px 0}
+.ev .t{font-size:1.05em}
+.ev .s{color:var(--muted);font-size:.85em;text-transform:uppercase;letter-spacing:.06em}
+.note{color:var(--muted);font-size:.88em;font-style:italic}
+.not{background:#fdf3f3;border:1px solid #e5c4c4;padding:4px 20px 14px;border-radius:6px}
+.proj{background:var(--ink);color:#f2f4f6;padding:8px 26px 24px;border-radius:8px;margin-top:30px}
+.proj h2{color:#fff}
+.proj .meta{color:#c8d2dc}
+.proj .btns{margin-top:16px}
+.btn{display:inline-block;background:var(--brass);color:#101418;font-weight:bold;
+  padding:12px 22px;border-radius:6px;text-decoration:none;margin:0 12px 10px 0;font-size:.95em}
+.btn.ghost{background:transparent;color:#fff;border:2px solid #fff}
+.back{display:inline-block;margin:22px 0 0;color:var(--accent);font-weight:bold}
+.closing{border-top:3px solid var(--brass);margin-top:44px;padding-top:8px;max-width:44em}
+footer{border-top:1px solid var(--line);margin-top:48px;padding-top:14px;color:var(--muted);font-size:.85em}
+a:focus{outline:3px solid var(--brass);outline-offset:2px}
+@media (max-width:640px){body{font-size:18px}h1{font-size:1.7em}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<div class="brand">Pains of Brazil</div>
+<div class="langs"><a href="../pt/">Português</a> &middot; <strong>English</strong> &middot; <a href="../es/">Español</a></div>
+</header>
+<a class="back" href="index.html">← All problems</a>
+<h1>Disaster alerts nobody understands</h1>
+<div class="headline">Only 1.83% of SMS alerts were complete</div>
+<h2>The pain</h2>
+<p>The alert arrives without saying exactly where, until when, or what to do — and, in the middle of a flood or a landslide, a confusing message costs lives.</p>
+<h2>Evidence</h2>
+<div class="ev"><div class="t">Of 73,701 alert SMS messages (2018–2023), only 1.83% were complete; 5.9% named a specific location; 9% had an end time</div><div class="s">PUCPR study, 2018–2023 data</div></div><div class="ev"><div class="t">The 2024 Rio Grande do Sul floods: 478 municipalities affected and 183 dead</div><div class="s">Official balance, 2024</div></div>
+<p class="note">Figures as reported by the source indicated.</p>
+<h2>What the software solves</h2>
+<p>A reviewer that scores the alert draft, points out in plain language what is missing and exports the message in the international CAP standard.</p>
+<h2>What it does NOT solve</h2>
+<div class="not"><p>It sends no alerts and integrates with no official system — it improves the message before it goes out.</p></div>
+<div class="proj">
+<h2>The project: Alerta Claro</h2>
+<p>Civil-defence alert reviewer with CAP export.</p>
+<p class="meta">82% (14/17) of v1.0 &middot; 36 tests</p>
+<div class="btns">
+<a class="btn" href="https://scorpioncodebr.github.io/alerta-claro/">Visit the project site</a>
+<a class="btn ghost" href="https://github.com/ScorpionCodeBr/alerta-claro">View the code on GitHub</a>
+</div>
+</div>
+<a class="back" href="index.html">← All problems</a>
+<footer>Static site, no tracking. Numbers always carry source and date, labelled as reported.</footer>
+</div>
+</body>
+</html>

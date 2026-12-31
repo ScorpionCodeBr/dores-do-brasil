@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pains of Brazil</title>
+<style>
+:root{
+  --ink:#101418; --paper:#ffffff; --muted:#4a5560;
+  --accent:#14467c; --brass:#b08d2f; --line:#d9dee4;
+  --card:#f6f8fa;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman',serif;
+  font-size:20px;line-height:1.6}
+.wrap{max-width:1020px;margin:0 auto;padding:0 20px 64px}
+header{border-bottom:3px solid var(--brass);padding:28px 0 18px;margin-bottom:8px}
+.brand{font-size:.82em;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);font-weight:bold}
+h1{font-size:2.1em;line-height:1.15;margin:.25em 0 .3em}
+h2{font-size:1.35em;margin:1.4em 0 .4em;color:var(--ink)}
+.tagline{font-size:1.12em;color:var(--muted);max-width:44em}
+.langs{font-size:.85em;margin-top:10px}
+.langs a{color:var(--accent);margin-right:14px}
+.intro{max-width:44em}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:18px;margin-top:26px}
+.card{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--accent);
+  padding:18px 20px;border-radius:6px}
+.card h3{margin:.1em 0 .35em;font-size:1.12em;line-height:1.3}
+.card h3 a{color:var(--ink);text-decoration:none}
+.card h3 a:hover{text-decoration:underline}
+.card .num{font-size:1.25em;font-weight:bold;color:var(--accent);line-height:1.35}
+.card p{margin:.5em 0 0;color:var(--muted);font-size:.92em}
+.card .go{display:inline-block;margin-top:12px;color:var(--accent);font-weight:bold}
+.headline{font-size:1.5em;font-weight:bold;color:var(--accent);line-height:1.3;margin:.2em 0 .6em}
+.ev{border-left:4px solid var(--brass);padding:6px 0 6px 16px;margin:14px 0}
+.ev .t{font-size:1.05em}
+.ev .s{color:var(--muted);font-size:.85em;text-transform:uppercase;letter-spacing:.06em}
+.note{color:var(--muted);font-size:.88em;font-style:italic}
+.not{background:#fdf3f3;border:1px solid #e5c4c4;padding:4px 20px 14px;border-radius:6px}
+.proj{background:var(--ink);color:#f2f4f6;padding:8px 26px 24px;border-radius:8px;margin-top:30px}
+.proj h2{color:#fff}
+.proj .meta{color:#c8d2dc}
+.proj .btns{margin-top:16px}
+.btn{display:inline-block;background:var(--brass);color:#101418;font-weight:bold;
+  padding:12px 22px;border-radius:6px;text-decoration:none;margin:0 12px 10px 0;font-size:.95em}
+.btn.ghost{background:transparent;color:#fff;border:2px solid #fff}
+.back{display:inline-block;margin:22px 0 0;color:var(--accent);font-weight:bold}
+.closing{border-top:3px solid var(--brass);margin-top:44px;padding-top:8px;max-width:44em}
+footer{border-top:1px solid var(--line);margin-top:48px;padding-top:14px;color:var(--muted);font-size:.85em}
+a:focus{outline:3px solid var(--brass);outline-offset:2px}
+@media (max-width:640px){body{font-size:18px}h1{font-size:1.7em}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<div class="brand">Pains of Brazil</div>
+<div class="langs"><a href="../pt/">Português</a> &middot; <strong>English</strong> &middot; <a href="../es/">Español</a></div>
+</header>
+<h1>Pains of Brazil</h1>
+<p class="tagline">Nine documented problems of Brazil — and nine open software projects attacking the slice that software can actually solve.</p>
+<p class="intro">Each page presents one problem: the pain in plain language, the evidence with source and date, what the software solves, what it does not solve — and the project built for it.</p>
+<div class="grid">
+<div class="card">
+<h3><a href="sus.html">SUS queues and appointments lost to no-shows</a></h3>
+<div class="num">1.9 million people in the elective-surgery queue (2025)</div>
+<p>Confirma &amp; Repassa &middot; 80% (12/15) of v1.0</p>
+<a class="go" href="sus.html">Confirma &amp; Repassa &rarr;</a>
+</div><div class="card">
+<h3><a href="inss.html">INSS benefits denied over avoidable errors</a></h3>
+<div class="num">4.3 million denials in the first half of 2026</div>
+<p>Benefício Sem Erro &middot; 93% (13/14) of v1.0</p>
+<a class="go" href="inss.html">Benefício Sem Erro &rarr;</a>
+</div><div class="card">
+<h3><a href="pix.html">Pix and WhatsApp scams</a></h3>
+<div class="num">24 million victims in 12 months, ~R$ 29 billion lost</div>
+<p>Pausa Antes do Pix &middot; 83% (10/12) of v1.0</p>
+<a class="go" href="pix.html">Pausa Antes do Pix &rarr;</a>
+</div><div class="card">
+<h3><a href="cadunico.html">CadÚnico: losing the benefit over a deadline</a></h3>
+<div class="num">11.3 million families called in the 2026 review</div>
+<p>CadÚnico no Prazo &middot; 79% (11/14) of v1.0</p>
+<a class="go" href="cadunico.html">CadÚnico no Prazo &rarr;</a>
+</div><div class="card">
+<h3><a href="alertas.html">Disaster alerts nobody understands</a></h3>
+<div class="num">Only 1.83% of SMS alerts were complete</div>
+<p>Alerta Claro &middot; 82% (14/17) of v1.0</p>
+<a class="go" href="alertas.html">Alerta Claro &rarr;</a>
+</div><div class="card">
+<h3><a href="mei.html">MEIs excluded from Simples without noticing</a></h3>
+<div class="num">1.1 million MEIs notified for exclusion</div>
+<p>MEI em Dia &middot; 80% (12/15) of v1.0</p>
+<a class="go" href="mei.html">MEI em Dia &rarr;</a>
+</div><div class="card">
+<h3><a href="onibus.html">No reliable bus timetable outside the capitals</a></h3>
+<div class="num">Only 35% of systems publish their route and timetable data</div>
+<p>Ônibus na Hora &middot; 83% (10/12) of v1.0</p>
+<a class="go" href="onibus.html">Ônibus na Hora &rarr;</a>
+</div><div class="card">
+<h3><a href="creche.html">Creche queues hidden in a drawer</a></h3>
+<div class="num">826 thousand children in line for a creche place</div>
+<p>Fila da Creche &middot; 80% (12/15) of v1.0</p>
+<a class="go" href="creche.html">Fila da Creche &rarr;</a>
+</div><div class="card">
+<h3><a href="rural.html">Family farmers selling without knowing the real price</a></h3>
+<div class="num">Only 11% of CAR registrations have been analysed</div>
+<p>Preço Líquido Rural &middot; 79% (11/14) of v1.0</p>
+<a class="go" href="rural.html">Preço Líquido Rural &rarr;</a>
+</div>
+</div>
+<div class="closing">
+<h2>Everything is open</h2>
+<p>All projects are open (AGPLv3 licence): any country, organ, institution or company may apply and implement the ideas, as applicable, without authorization.</p>
+</div>
+<footer>Static site, no tracking. Numbers always carry source and date, labelled as reported.</footer>
+</div>
+</body>
+</html>

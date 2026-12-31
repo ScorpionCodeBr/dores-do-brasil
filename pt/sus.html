@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Filas do SUS e consultas perdidas por falta — Dores do Brasil</title>
+<style>
+:root{
+  --ink:#101418; --paper:#ffffff; --muted:#4a5560;
+  --accent:#14467c; --brass:#b08d2f; --line:#d9dee4;
+  --card:#f6f8fa;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman',serif;
+  font-size:20px;line-height:1.6}
+.wrap{max-width:1020px;margin:0 auto;padding:0 20px 64px}
+header{border-bottom:3px solid var(--brass);padding:28px 0 18px;margin-bottom:8px}
+.brand{font-size:.82em;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);font-weight:bold}
+h1{font-size:2.1em;line-height:1.15;margin:.25em 0 .3em}
+h2{font-size:1.35em;margin:1.4em 0 .4em;color:var(--ink)}
+.tagline{font-size:1.12em;color:var(--muted);max-width:44em}
+.langs{font-size:.85em;margin-top:10px}
+.langs a{color:var(--accent);margin-right:14px}
+.intro{max-width:44em}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:18px;margin-top:26px}
+.card{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--accent);
+  padding:18px 20px;border-radius:6px}
+.card h3{margin:.1em 0 .35em;font-size:1.12em;line-height:1.3}
+.card h3 a{color:var(--ink);text-decoration:none}
+.card h3 a:hover{text-decoration:underline}
+.card .num{font-size:1.25em;font-weight:bold;color:var(--accent);line-height:1.35}
+.card p{margin:.5em 0 0;color:var(--muted);font-size:.92em}
+.card .go{display:inline-block;margin-top:12px;color:var(--accent);font-weight:bold}
+.headline{font-size:1.5em;font-weight:bold;color:var(--accent);line-height:1.3;margin:.2em 0 .6em}
+.ev{border-left:4px solid var(--brass);padding:6px 0 6px 16px;margin:14px 0}
+.ev .t{font-size:1.05em}
+.ev .s{color:var(--muted);font-size:.85em;text-transform:uppercase;letter-spacing:.06em}
+.note{color:var(--muted);font-size:.88em;font-style:italic}
+.not{background:#fdf3f3;border:1px solid #e5c4c4;padding:4px 20px 14px;border-radius:6px}
+.proj{background:var(--ink);color:#f2f4f6;padding:8px 26px 24px;border-radius:8px;margin-top:30px}
+.proj h2{color:#fff}
+.proj .meta{color:#c8d2dc}
+.proj .btns{margin-top:16px}
+.btn{display:inline-block;background:var(--brass);color:#101418;font-weight:bold;
+  padding:12px 22px;border-radius:6px;text-decoration:none;margin:0 12px 10px 0;font-size:.95em}
+.btn.ghost{background:transparent;color:#fff;border:2px solid #fff}
+.back{display:inline-block;margin:22px 0 0;color:var(--accent);font-weight:bold}
+.closing{border-top:3px solid var(--brass);margin-top:44px;padding-top:8px;max-width:44em}
+footer{border-top:1px solid var(--line);margin-top:48px;padding-top:14px;color:var(--muted);font-size:.85em}
+a:focus{outline:3px solid var(--brass);outline-offset:2px}
+@media (max-width:640px){body{font-size:18px}h1{font-size:1.7em}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<div class="brand">Dores do Brasil</div>
+<div class="langs"><strong>Português</strong> &middot; <a href="../en/">English</a> &middot; <a href="../es/">Español</a></div>
+</header>
+<a class="back" href="index.html">← Todos os problemas</a>
+<h1>Filas do SUS e consultas perdidas por falta</h1>
+<div class="headline">1,9 milhão de pessoas na fila de cirurgias eletivas (2025)</div>
+<h2>A dor</h2>
+<p>Quem depende do SUS espera meses por uma consulta ou cirurgia — e, quando a vaga finalmente sai, muita gente não aparece. A vaga se perde, enquanto a fila continua enorme.</p>
+<h2>Evidências</h2>
+<div class="ev"><div class="t">1,9 milhão de pessoas na fila por cirurgias eletivas em 2025 (eram 1,1 milhão em 2023)</div><div class="s">TCU, 2025</div></div><div class="ev"><div class="t">5,7 milhões aguardando consulta com especialista em janeiro de 2025</div><div class="s">Sisreg, jan/2025</div></div><div class="ev"><div class="t">Faltas de 13% em Porto Alegre e 23,08% em Barra do Garças; em Divinópolis, cerca de R$ 4,5 milhões em consultas perdidas</div><div class="s">Dados municipais reportados, 2025</div></div>
+<p class="note">Valores conforme reportados pela fonte indicada.</p>
+<h2>O que o software resolve</h2>
+<p>Confirmação simples da consulta, cancelamento fácil e repasse automático da vaga liberada para o próximo da fila. Na simulação do projeto, 89 de 205 vagas desperdiçadas foram recuperadas (43,4%).</p>
+<h2>O que ele NÃO resolve</h2>
+<div class="not"><p>Não cria vagas, médicos nem consultas novas — só evita que a vaga que já existe seja desperdiçada.</p></div>
+<div class="proj">
+<h2>O projeto: Confirma &amp; Repassa</h2>
+<p>Confirmação em um passo e repasse de vagas do SUS, para a fila andar.</p>
+<p class="meta">80% (12/15) da v1.0 &middot; 15 testes</p>
+<div class="btns">
+<a class="btn" href="https://scorpioncodebr.github.io/confirma-e-repassa/">Visitar o site do projeto</a>
+<a class="btn ghost" href="https://github.com/ScorpionCodeBr/confirma-e-repassa">Ver o código no GitHub</a>
+</div>
+</div>
+<a class="back" href="index.html">← Todos os problemas</a>
+<footer>Site estático, sem rastreamento. Números sempre com fonte e data, rotulados como reportados.</footer>
+</div>
+</body>
+</html>

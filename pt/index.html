@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dores do Brasil</title>
+<style>
+:root{
+  --ink:#101418; --paper:#ffffff; --muted:#4a5560;
+  --accent:#14467c; --brass:#b08d2f; --line:#d9dee4;
+  --card:#f6f8fa;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman',serif;
+  font-size:20px;line-height:1.6}
+.wrap{max-width:1020px;margin:0 auto;padding:0 20px 64px}
+header{border-bottom:3px solid var(--brass);padding:28px 0 18px;margin-bottom:8px}
+.brand{font-size:.82em;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);font-weight:bold}
+h1{font-size:2.1em;line-height:1.15;margin:.25em 0 .3em}
+h2{font-size:1.35em;margin:1.4em 0 .4em;color:var(--ink)}
+.tagline{font-size:1.12em;color:var(--muted);max-width:44em}
+.langs{font-size:.85em;margin-top:10px}
+.langs a{color:var(--accent);margin-right:14px}
+.intro{max-width:44em}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:18px;margin-top:26px}
+.card{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--accent);
+  padding:18px 20px;border-radius:6px}
+.card h3{margin:.1em 0 .35em;font-size:1.12em;line-height:1.3}
+.card h3 a{color:var(--ink);text-decoration:none}
+.card h3 a:hover{text-decoration:underline}
+.card .num{font-size:1.25em;font-weight:bold;color:var(--accent);line-height:1.35}
+.card p{margin:.5em 0 0;color:var(--muted);font-size:.92em}
+.card .go{display:inline-block;margin-top:12px;color:var(--accent);font-weight:bold}
+.headline{font-size:1.5em;font-weight:bold;color:var(--accent);line-height:1.3;margin:.2em 0 .6em}
+.ev{border-left:4px solid var(--brass);padding:6px 0 6px 16px;margin:14px 0}
+.ev .t{font-size:1.05em}
+.ev .s{color:var(--muted);font-size:.85em;text-transform:uppercase;letter-spacing:.06em}
+.note{color:var(--muted);font-size:.88em;font-style:italic}
+.not{background:#fdf3f3;border:1px solid #e5c4c4;padding:4px 20px 14px;border-radius:6px}
+.proj{background:var(--ink);color:#f2f4f6;padding:8px 26px 24px;border-radius:8px;margin-top:30px}
+.proj h2{color:#fff}
+.proj .meta{color:#c8d2dc}
+.proj .btns{margin-top:16px}
+.btn{display:inline-block;background:var(--brass);color:#101418;font-weight:bold;
+  padding:12px 22px;border-radius:6px;text-decoration:none;margin:0 12px 10px 0;font-size:.95em}
+.btn.ghost{background:transparent;color:#fff;border:2px solid #fff}
+.back{display:inline-block;margin:22px 0 0;color:var(--accent);font-weight:bold}
+.closing{border-top:3px solid var(--brass);margin-top:44px;padding-top:8px;max-width:44em}
+footer{border-top:1px solid var(--line);margin-top:48px;padding-top:14px;color:var(--muted);font-size:.85em}
+a:focus{outline:3px solid var(--brass);outline-offset:2px}
+@media (max-width:640px){body{font-size:18px}h1{font-size:1.7em}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<div class="brand">Dores do Brasil</div>
+<div class="langs"><strong>Português</strong> &middot; <a href="../en/">English</a> &middot; <a href="../es/">Español</a></div>
+</header>
+<h1>Dores do Brasil</h1>
+<p class="tagline">Nove problemas documentados do Brasil — e nove projetos abertos de software atacando a fatia que software consegue resolver.</p>
+<p class="intro">Cada página apresenta um problema: a dor em linguagem simples, as evidências com fonte e data, o que o software resolve, o que ele não resolve — e o projeto construído para ele.</p>
+<div class="grid">
+<div class="card">
+<h3><a href="sus.html">Filas do SUS e consultas perdidas por falta</a></h3>
+<div class="num">1,9 milhão de pessoas na fila de cirurgias eletivas (2025)</div>
+<p>Confirma &amp; Repassa &middot; 80% (12/15) da v1.0</p>
+<a class="go" href="sus.html">Confirma &amp; Repassa &rarr;</a>
+</div><div class="card">
+<h3><a href="inss.html">Benefício do INSS negado por erro evitável</a></h3>
+<div class="num">4,3 milhões de indeferimentos no 1º semestre de 2026</div>
+<p>Benefício Sem Erro &middot; 93% (13/14) da v1.0</p>
+<a class="go" href="inss.html">Benefício Sem Erro &rarr;</a>
+</div><div class="card">
+<h3><a href="pix.html">Golpes de Pix e WhatsApp</a></h3>
+<div class="num">24 milhões de vítimas em 12 meses, ~R$ 29 bilhões perdidos</div>
+<p>Pausa Antes do Pix &middot; 83% (10/12) da v1.0</p>
+<a class="go" href="pix.html">Pausa Antes do Pix &rarr;</a>
+</div><div class="card">
+<h3><a href="cadunico.html">CadÚnico: perder o benefício por um prazo</a></h3>
+<div class="num">11,3 milhões de famílias chamadas na revisão de 2026</div>
+<p>CadÚnico no Prazo &middot; 79% (11/14) da v1.0</p>
+<a class="go" href="cadunico.html">CadÚnico no Prazo &rarr;</a>
+</div><div class="card">
+<h3><a href="alertas.html">Alertas de desastre que ninguém entende</a></h3>
+<div class="num">Só 1,83% dos alertas por SMS eram completos</div>
+<p>Alerta Claro &middot; 82% (14/17) da v1.0</p>
+<a class="go" href="alertas.html">Alerta Claro &rarr;</a>
+</div><div class="card">
+<h3><a href="mei.html">MEI excluído do Simples sem perceber</a></h3>
+<div class="num">1,1 milhão de MEIs notificados para exclusão</div>
+<p>MEI em Dia &middot; 80% (12/15) da v1.0</p>
+<a class="go" href="mei.html">MEI em Dia &rarr;</a>
+</div><div class="card">
+<h3><a href="onibus.html">Ônibus sem horário confiável fora das capitais</a></h3>
+<div class="num">Só 35% dos sistemas publicam os dados de linhas e horários</div>
+<p>Ônibus na Hora &middot; 83% (10/12) da v1.0</p>
+<a class="go" href="onibus.html">Ônibus na Hora &rarr;</a>
+</div><div class="card">
+<h3><a href="creche.html">Fila de creche escondida na gaveta</a></h3>
+<div class="num">826 mil crianças na fila por uma vaga de creche</div>
+<p>Fila da Creche &middot; 80% (12/15) da v1.0</p>
+<a class="go" href="creche.html">Fila da Creche &rarr;</a>
+</div><div class="card">
+<h3><a href="rural.html">Agricultor familiar vendendo sem saber o preço real</a></h3>
+<div class="num">Só 11% dos cadastros do CAR foram analisados</div>
+<p>Preço Líquido Rural &middot; 79% (11/14) da v1.0</p>
+<a class="go" href="rural.html">Preço Líquido Rural &rarr;</a>
+</div>
+</div>
+<div class="closing">
+<h2>Tudo aberto</h2>
+<p>Todos os projetos são abertos (licença AGPLv3): qualquer país, órgão, instituição ou empresa pode aplicar e implementar as ideias, no que couber, sem autorização.</p>
+</div>
+<footer>Site estático, sem rastreamento. Números sempre com fonte e data, rotulados como reportados.</footer>
+</div>
+</body>
+</html>
